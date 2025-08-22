@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+
+
+
+
+
+<body>
+    <div class=" container-fluid my-5 ">
+
+
+
+
+        <div class="row justify-content-around">
+            <div class="col-md-5">
+                <div class="card border-0">
+                    <div class="card-header pb-0">
+                        <h2 class="card-title space ">Checkout</h2>
+                        <p class="card-text text-muted mt-4  space">SHIPPING DETAILS</p>
+                        <hr class="my-0">
+                    </div>
+                    <div class="card-body">
+                        <div class="row justify-content-between">
+                            <div class="col-auto mt-0">
+                                <p><b>HomeWear</b></p>
+                            </div>
+                            <div class="col-auto">
+                                <p><b>Homewear@gmail.com</b> </p>
+                            </div>
+                        </div>
+                        <form class="row g-3" onsubmit="checkOutBtn()">
+                            <div class="col-12">
+                                <label for="inputAddress" class="form-label">Kontak</label>
+                                <input type="text" class="form-control" id="inputAddress" placeholder="Email" required>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="gridCheck">
+                                    <label class="form-check-label" for="gridCheck">
+                                        Email saya dengan berita penawaran
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="row mt-4">
+                                <div class="col">
+                                    <p>Alamat Pengiriman</p>
+                                    <hr class="mt-0">
+                                </div>
+                            </div>
+                            <select class="form-select" aria-label="Default select example" id="inputProvinsi" onchange="populateKota()" required>
+                                <option readonly hidden>Pilih wilayah</option>
+                                <option value="Jawa Tengah">Jawa Tengah</option>
+                                <option value="D.I.Yogyakarta">D.I.Yogyakarta</option>
+                                <option value="Jakarta">Jakarta</option>
+                            </select>
+                        
+                            <div class="col-md-6">
+                                <label for="inputEmail4" class="form-label"> </label>
+                                <input type="text" class="form-control" id="inputNamaDepan" placeholder=" Nama Depan" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="inputPassword4" class="form-label"></label>
+                                <input type="text" class="form-control" id="inputNamaBelakang" placeholder="Nama Belakang" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="inputAddress" class="form-label"></label>
+                                <input type="text" class="form-control" id="inputAddress" placeholder="Alamat" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="inputAddress2" class="form-label"></label>
+                                <input type="text" class="form-control" id="inputAddress2" placeholder="Perusahaan(Opsional)">
+                            </div>
+                        
+                            <div class="col-md-12">
+                                <label for="inputState" class="form-label"></label>
+                                <select id="inputKota" class="form-select" required>
+                                    <option  readonly hidden>Kota</option>
+                                    <!-- Options will be populated dynamically -->
+                                </select>
+                            </div>
+                            <div class="col-md-8">
+                                <label for="inputCity" class="form-label"></label>
+                                <input type="text" class="form-control" id="inputCity" placeholder="Kelurahan" required>
+                            </div>
+                            <div class="col-md-4">
+                                <label for="inputZip" class="form-label"></label>
+                                <input type="number" class="form-control" id="inputZip" placeholder="Zip" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="inputAddress" class="form-label"></label>
+                                <input type="number" class="form-control" id="inputAddress" placeholder="No Telepon" required>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label for="inputState" class="form-label">Metode Pembayaran</label>
+                            <select name="inputState" id="inputState" class="form-select" required>
+                                <option value="Pilih" selected>Pilih metode pembayaran</option> 
+                                <option value="Provinsi DIY">Bank Mandiri</option>
+                                <option value="Provinsi Jawa barat">Bank BCA</option>
+                                <option value="Provinsi Jawa tengah">Bank Jago</option>
+                                <option value="Provinsi Jawa tengah">Bank BRI</option>
+                                <option value="Provinsi Jawa tengah">Bank BNI</option>
+                                <option value="Provinsi Jawa tengah">Bank Muamalat</option>
+                                <option value="Provinsi Jawa tengah">SEABANK</option>
+                                <option value="Provinsi Jawa tengah">Bank Mega</option>
+                            </select>
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary">Selanjutnya</button>
+                            </div>
+                        
+                        </form>
+                        
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="card border-0 ">
+                    <div class="card-header card-2">
+                        <p class="card-text text-muted mt-md-4  mb-2 space">YOUR ORDER <span
+                                class=" small text-muted ml-2 cursor-pointer">EDIT SHOPPING BAG</span> </p>
+                        <hr class="my-2">
+                    </div>
+                    <div class="card-body pt-0">
+                        <!-- The container where we'll append the cart items -->
+                        <div id="cartItemsContainer"></div>
+
+                        <!-- The container for the subtotal, shipping, and total section -->
+                        <div id="cartSummaryContainer"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script>
+        // Function to calculate the subtotal based on cart items
+        function calculateSubtotal(cartItems) {
+            return cartItems.reduce((total, cartItem) => total + cartItem.price * cartItem.quantity, 0);
+        }
+
+        // Function to generate HTML for the cart item
+        function generateCartItemHTML(cartItem) {
+            return `
+      <div class="row  justify-content-between">
+        <div class="col-auto col-md-7">
+          <div class="media flex-column flex-sm-row">
+            <img src="${cartItem.src}" width="100" height="100">
+            <div class="media-body  my-auto">
+              <div class="row">
+                <div class="col-auto">
+                  <p class="mb-0"><b>${cartItem.name}</b></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="pl-0 flex-sm-col col-auto  my-auto">
+          <p class="boxed-1">${cartItem.quantity}</p>
+        </div>
+        <div class="pl-0 flex-sm-col col-auto my-auto">
+          <p><b>Rp ${cartItem.price * cartItem.quantity}</b></p>
+        </div>
+      </div>
+      <hr class="my-2">
+    `;
+        }
+
+        // Function to generate HTML for the cart summary section
+        function generateCartSummaryHTML(subtotal) {
+            const shipping = 0; // You can set the shipping cost here
+            const total = subtotal + shipping;
+
+            return `
+      <div class="row">
+        <div class="col">
+          <div class="row justify-content-between">
+            <div class="col-4">
+              <p class="mb-1"><b>Subtotal</b></p>
+            </div>
+            <div class="flex-sm-col col-auto">
+              <p class="mb-1"><b>Rp ${subtotal}</b></p>
+            </div>
+          </div>
+          <div class="row justify-content-between">
+            <div class="col">
+              <p class="mb-1"><b>Shipping</b></p>
+            </div>
+            <div class="flex-sm-col col-auto">
+              <p class="mb-1"><b>${shipping === 0 ? 'Free' : `Rp ${shipping}`}</b></p>
+            </div>
+          </div>
+          <div class="row justify-content-between">
+            <div class="col-4">
+              <p><b>Total</b></p>
+            </div>
+            <div class="flex-sm-col col-auto">
+              <p class="mb-1"><b>Rp ${total}</b></p>
+            </div>
+          </div>
+          <hr class="my-0">
+        </div>
+      </div>
+    `;
+        }
+
+        // Get the container where we'll append the cart items
+        const cartItemsContainer = document.getElementById("cartItemsContainer");
+        // Get the container where we'll append the cart summary section
+        const cartSummaryContainer = document.getElementById("cartSummaryContainer");
+
+        // Get the cart items from the localStorage
+        const cartItems = JSON.parse(localStorage.getItem("cartItems")) || [];
+        
+        console.log(cartItems);
+
+        // Generate HTML for each cart item and append it to the container
+        cartItems.forEach(cartItem => {
+            const cartItemHTML = generateCartItemHTML(cartItem);
+            cartItemsContainer.insertAdjacentHTML("beforeend", cartItemHTML);
+        });
+
+        // Calculate the subtotal based on cart items
+        const subtotal = calculateSubtotal(cartItems);
+
+        // Generate HTML for the cart summary section and append it to the container
+        const cartSummaryHTML = generateCartSummaryHTML(subtotal);
+        cartSummaryContainer.insertAdjacentHTML("beforeend", cartSummaryHTML);
+        function checkOutBtn() {
+            localStorage.removeItem("cartItems");
+            // After clearing the cart, you can also reload the page to update the UI
+            alert("Berhasil Checkout");
+            window.location.href = "index.html";
+        }
+
+    </script>
+<script>
+    function populateKota() {
+        const provinsiSelect = document.getElementById("inputProvinsi");
+        const kotaSelect = document.getElementById("inputKota");
+        const selectedProvinsi = provinsiSelect.value;
+
+        // Clear the existing options
+        kotaSelect.innerHTML = '<option selected>Kota</option>';
+
+        if (selectedProvinsi === "Jawa Tengah") {
+            // Populate with Jawa Tengah Kota/Kabupaten data
+            const jawaTengahData = [
+            {"id":"3301","province_id":"33","name":"KABUPATEN CILACAP"},
+{"id":"3302","province_id":"33","name":"KABUPATEN BANYUMAS"},
+{"id":"3303","province_id":"33","name":"KABUPATEN PURBALINGGA"},
+{"id":"3304","province_id":"33","name":"KABUPATEN BANJARNEGARA"},
+{"id":"3305","province_id":"33","name":"KABUPATEN KEBUMEN"},
+{"id":"3306","province_id":"33","name":"KABUPATEN PURWOREJO"},
+{"id":"3307","province_id":"33","name":"KABUPATEN WONOSOBO"},
+{"id":"3308","province_id":"33","name":"KABUPATEN MAGELANG"},
+{"id":"3309","province_id":"33","name":"KABUPATEN BOYOLALI"},
+{"id":"3310","province_id":"33","name":"KABUPATEN KLATEN"},
+{"id":"3311","province_id":"33","name":"KABUPATEN SUKOHARJO"},
+{"id":"3312","province_id":"33","name":"KABUPATEN WONOGIRI"},
+{"id":"3313","province_id":"33","name":"KABUPATEN KARANGANYAR"},
+{"id":"3314","province_id":"33","name":"KABUPATEN SRAGEN"},
+{"id":"3315","province_id":"33","name":"KABUPATEN GROBOGAN"},
+{"id":"3316","province_id":"33","name":"KABUPATEN BLORA"},
+{"id":"3317","province_id":"33","name":"KABUPATEN REMBANG"},
+{"id":"3318","province_id":"33","name":"KABUPATEN PATI"},
+{"id":"3319","province_id":"33","name":"KABUPATEN KUDUS"},
+{"id":"3320","province_id":"33","name":"KABUPATEN JEPARA"},
+{"id":"3321","province_id":"33","name":"KABUPATEN DEMAK"},
+{"id":"3322","province_id":"33","name":"KABUPATEN SEMARANG"},
+{"id":"3323","province_id":"33","name":"KABUPATEN TEMANGGUNG"},
+{"id":"3324","province_id":"33","name":"KABUPATEN KENDAL"},
+{"id":"3325","province_id":"33","name":"KABUPATEN BATANG"},
+{"id":"3326","province_id":"33","name":"KABUPATEN PEKALONGAN"},
+{"id":"3327","province_id":"33","name":"KABUPATEN PEMALANG"},
+{"id":"3328","province_id":"33","name":"KABUPATEN TEGAL"},
+{"id":"3329","province_id":"33","name":"KABUPATEN BREBES"},
+{"id":"3371","province_id":"33","name":"KOTA MAGELANG"},
+{"id":"3372","province_id":"33","name":"KOTA SURAKARTA"},
+{"id":"3373","province_id":"33","name":"KOTA SALATIGA"},
+{"id":"3374","province_id":"33","name":"KOTA SEMARANG"},
+{"id":"3375","province_id":"33","name":"KOTA PEKALONGAN"},
+{"id":"3376","province_id":"33","name":"KOTA TEGAL"}
+            ];
+
+            jawaTengahData.forEach((kota) => {
+                const option = document.createElement("option");
+                option.text = kota.name;
+                kotaSelect.appendChild(option);
+            });
+        } else if (selectedProvinsi === "D.I.Yogyakarta") {
+            // Populate with D.I.Yogyakarta Kota/Kabupaten data
+            const yogyakartaData = [
+            {"id":"3401","province_id":"34","name":"KABUPATEN KULON PROGO"},
+{"id":"3402","province_id":"34","name":"KABUPATEN BANTUL"},
+{"id":"3403","province_id":"34","name":"KABUPATEN GUNUNG KIDUL"},
+{"id":"3404","province_id":"34","name":"KABUPATEN SLEMAN"},
+{"id":"3471","province_id":"34","name":"KOTA YOGYAKARTA"}
+            ];
+
+            yogyakartaData.forEach((kota) => {
+                const option = document.createElement("option");
+                option.text = kota.name;
+                kotaSelect.appendChild(option);
+            });
+        } else if (selectedProvinsi === "Jakarta") {
+            // Populate with Jakarta Kota/Kabupaten data
+            const jakartaData = [
+            {"id":"3101","province_id":"31","name":"KABUPATEN KEPULAUAN SERIBU"},
+{"id":"3171","province_id":"31","name":"KOTA JAKARTA SELATAN"},
+{"id":"3172","province_id":"31","name":"KOTA JAKARTA TIMUR"},
+{"id":"3173","province_id":"31","name":"KOTA JAKARTA PUSAT"},
+{"id":"3174","province_id":"31","name":"KOTA JAKARTA BARAT"},
+{"id":"3175","province_id":"31","name":"KOTA JAKARTA UTARA"}
+            ];
+
+            jakartaData.forEach((kota) => {
+                const option = document.createElement("option");
+                option.text = kota.name;
+                kotaSelect.appendChild(option);
+            });
+        }
+    }
+</script>
+
+</body>
+
+
+
+
+
+
+
+</html>

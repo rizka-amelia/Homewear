@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <!-- fontawesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css">
+    <!-- custom css -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container-fluid">
+            <div class="navbar-right"> <!-- Content pinggir -->
+                <div class="collapse navbar-collapse order-lg-1" id="navMenu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item px-2 py-2">
+                            <a class="nav-link text-uppercase text-dark" href="pria.html">pria</a>
+                        </li>
+                        <li class="nav-item px-2 py-2">
+                            <a class="nav-link text-uppercase text-dark" href="wanita.html">wanita</a>
+                        </li>
+                        <li class="nav-item px-2 py-2">
+                            <a class="nav-link text-uppercase text-dark" href="anak.html">anak</a>
+                        </li>
+                        <li class="nav-item px-2 py-2">
+                            <a class="nav-link text-uppercase text-dark" href="sale.html">sale</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!--  logo di tengah -->
+            <a class="navbar-brand center" href="index.html">
+                <img src="images/logo.png" alt="Your Logo" style="height: 50px; width: auto;">
+                <span>Homewear</span>
+              </a>
+
+            <div class="navbar-left"> <!-- Content kiri -->
+                <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navMenu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="order-lg-2 nav-btns">
+                    <button type="button" class="btn position-relative">
+                        <i class="fa fa-search"></i>
+
+                    </button>
+                    <a href="login.html" class="btn position-relative no-border no-hover"
+                        style="border: none; outline: none; text-decoration: none; color: #000000; ">
+                        <i class="fa fa-user"></i>
+                    </a>
+
+                    <button type="button" class="btn position-relative">
+                        <i class="fa fa-heart"></i>
+                    </button>
+                    <button type="button" class="btn position-relative ">
+                        <i class="fa fa-shopping-cart"></i>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- end of navbar -->
+
+    <header id="header" class="vh-50" style="padding-top: 70px;">
+    </header>
+
+
+
+    <!-- form -->
+    <div class="cards row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card h-100">
+
+                <div class="card-body">
+                    <h5 style="text-align: center;">Masuk</h5>
+                    <hr class="garis" color="0000" width="350px">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Kata Sandi</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Masuk</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 style="text-align: center;">Buat Akun</h5>
+                    <hr class="garis" color="0000" width="350px">
+                    <p class="card-text">Membuat akun memiliki banyak manfaat :</p>
+                    <div style="margin:0;padding:0;">
+                        <table width="100%" cellpadding="2" class="" style="font-size: 12px;">
+                            <tbody>
+                                <tr valign="top">
+                                    <td width="50%" valign="top" style="padding:0px 10px 10px 0px;">✔️ Produk dengan
+                                        harga spesial</td>
+                                    <td width="50%" valign="top" style="padding:0px 0px 10px 10px;">✔️ Pembayaran lebih
+                                        cepat</td>
+                                </tr>
+                                <tr valign="top">
+                                    <td width="50%" valign="top" style="padding:0px 10px 10px 0px;">✔️ Tebus hadiah
+                                        eklusif</td>
+                                    <td width="50%" valign="top" style="padding:0px 0px 10px 10px;">✔️ Lihat status
+                                        pesanan</td>
+                                </tr>
+                                <tr valign="top">
+                                    <td width="50%" valign="top" style="padding:0px 10px 10px 0px;">✔️ Mendapat poin
+                                        untuk setiap pembelian</td>
+                                    <td width="50%" valign="top" style="padding:0px 0px 10px 10px;">✔️ Informasi
+                                        informasi menarik lainnya</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a href="BuatAkun.html" type="button" class="btn position-relative ">
+                        Buat Akun
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- footer -->
+    <footer class="bg-dark py-5">
+        <div class="container">
+            <div class="row text-white g-4">
+                <div class="col-md-6 col-lg-3">
+                    <a class="text-uppercase text-decoration-none brand text-white" href="index.html">HomeWear</a>
+                    <p class="text-white text-muted mt-3"> </p>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-light">Hubungi</h5>
+                    <ul class="list-unstyled">
+                        <li class="my-3">
+                            <a href="#" class="text-white text-decoration-none text-muted">
+                                <i></i> +62 xxxx xxxx
+                            </a>
+                        </li>
+                        <li class="my-3">
+                            <a href="#" class="text-white text-decoration-none text-muted">
+                                <i></i> +62 xxxx xxxx
+                            </a>
+                        </li>
+                        <li class="my-3">
+                            <a href="#" class="text-white text-decoration-none text-muted">
+                                <i></i> help@homewear.com
+                            </a>
+                        </li>
+                        <li class="my-3">
+                            <a href="#" class="text-white text-decoration-none text-muted">
+                                <i></i> About Us
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-light mb-3">Contact Us</h5>
+                    <div class="d-flex justify-content-start align-items-start my-2 text-muted">
+                        <span class="me-3">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </span>
+                        <span class="fw-light">
+                            Home Wear, Condongatur, Yogyakarta, Jawa Tengah
+                        </span>
+                    </div>
+                    <div class="d-flex justify-content-start align-items-start my-2 text-muted">
+                        <span class="me-3">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+                        <span class="fw-light">
+                            homewear.support@gmail.com
+                        </span>
+                    </div>
+                    <div class="d-flex justify-content-start align-items-start my-2 text-muted">
+                        <span class="me-3">
+                            <i class="fas fa-phone-alt"></i>
+                        </span>
+                        <span class="fw-light">
+                            +62 8581 6147 1350
+                        </span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h5 class="fw-light mb-3">Follow Us</h5>
+                    <div>
+                        <ul class="list-unstyled d-flex">
+                            <li>
+                                <a href="#" class="text-white text-decoration-none text-muted fs-4 me-4">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none text-muted fs-4 me-4">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none text-muted fs-4 me-4">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-white text-decoration-none text-muted fs-4 me-4">
+                                    <i class="fab fa-pinterest"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- end of footer -->
+    <!-- shopping cart slide -->
+    <div class="shopping-cart-slide">
+        <h3>Keranjang</h3>
+        <div class="custom-html">
+            <div>
+                <div
+                    style="height:auto; width:100%; background:var(--pink);padding:20px 0px; margin:0px;text-align: center;display: inline-block;">
+
+                    <div style="color: #fff; font-weight: bold;padding:0;margin: 0;font-size: 15px;"><span
+                            style="color:#000000; ;font-size: 15px;">EXTRA 10% OFF</span> SALE PRICES</div>
+
+                    <div style="color: #fff; font-weight: bold;padding:4px 0px 0px 0px;margin: 0;font-size: 13px;">
+                        MENGGUNAKAN KODE: <span
+                            style="color: #000000;font-weight: bold;font-size: 13px;">HOMEWEAR</span></div>
+
+
+
+                    <div style="font-weight: bold;padding: 4px 0px;margin: 0;font-size: 11px;color: #fff;">Penawan
+                        Terbatas. </div>
+
+                    <div style="font-weight: normal;padding:4px 0px 0px 0px;margin: 0;font-size: 12px;"><a
+                            href="sale.html"
+                            style="color: #fff; text-decoration: underline;font-weight: bold;font-size: 12px;">SHOP
+                            SALE</a></div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="card mb-3" style="max-width: 540px;">
+            <div class="row g-0">
+                <div class="col-md-4">
+                    <img src="images/Men/Kaos2.jpeg" class="img-fluid rounded-start" alt="...">
+                </div>
+                <div class="col-md-8">
+                    <div class="card-body">
+                        <h5 class="card-title">T Shirt Strip 3.0</h5>
+                        <p class="card-text">M</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkout-container">
+            <div class="row justify-content-between">
+                <div class="col-4">
+                    <p class="mb-1"><b>Subtotal</b></p>
+                </div>
+                <div class="flex-sm-col col-auto">
+                    <p class="mb-1"><b>Rp 80.000</b></p>
+                </div>
+            </div>
+            <a href="cart.html" type="btn-secondary" class="btn position-relative d-block">Checkout</a>
+        </div>
+    </div>
+
+    <style>
+        .col {
+            width: 500px;
+            height: 400px;
+            margin: 0 auto;
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+    </style>
+    <!-- jquery -->
+    <script src="js/jquery-3.6.0.js"></script>
+    <!-- isotope js -->
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.js"></script>
+    <!-- bootstrap js -->
+    <script src="bootstrap-5.0.2-dist/js/bootstrap.min.js"></script>
+    <!-- custom js -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
